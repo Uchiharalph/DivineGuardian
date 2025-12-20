@@ -6,7 +6,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="border-b bg-black/80 backdrop-blur">
+    <header className="relative border-b bg-black/80 backdrop-blur">
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         
         {/* Logo */}
@@ -59,21 +59,19 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Navigation */}
-      {isOpen && (
-        <div className="md:hidden bg-black/80 backdrop-blur border-t">
-          <div className="px-6 py-4 flex flex-col gap-4 text-sm">
-            <Link href="/" className="hover:text-gray-500" onClick={() => setIsOpen(false)}>
-              Home
-            </Link>
-            <Link href="/about" className="hover:text-gray-500" onClick={() => setIsOpen(false)}>
-              About
-            </Link>
-            <Link href="/ContactUs" className="hover:text-gray-500" onClick={() => setIsOpen(false)}>
-              Contact Us
-            </Link>
-          </div>
+      <div className={`md:hidden ${isOpen ? 'block' : 'hidden'} absolute top-full left-0 w-full bg-black/80 backdrop-blur border-t z-50`}>
+        <div className="px-6 py-4 flex flex-col gap-4 text-sm">
+          <Link href="/" className="hover:text-gray-500" onClick={() => setIsOpen(false)}>
+            Home
+          </Link>
+          <Link href="/about" className="hover:text-gray-500" onClick={() => setIsOpen(false)}>
+            About
+          </Link>
+          <Link href="/ContactUs" className="hover:text-gray-500" onClick={() => setIsOpen(false)}>
+            Contact Us
+          </Link>
         </div>
-      )}
+      </div>
     </header>
   );
 }
