@@ -56,7 +56,7 @@ export default function ContactPage() {
             href="mailto:alexachikeh@divineguardian.com"
             className="text-blue-600 font-medium hover:underline"
           >
-            alexachikeh@divineguardian.com
+            alexachikeh@divineguardian.org
           </a>
         </motion.div>
 
