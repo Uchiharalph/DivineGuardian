@@ -53,7 +53,7 @@ export default function ContactPage() {
             Send us an email and we’ll get back to you shortly.
           </p>
           <a
-            href="mailto:alexachikeh@divineguardian.com"
+            href="mailto:alexachikeh@divineguardian.org"
             className="text-blue-600 font-medium hover:underline"
           >
             alexachikeh@divineguardian.org
